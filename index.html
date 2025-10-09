@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Умный Школьник: Полезные Приложения для Учебы</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon"> <!-- Добавьте иконку для сайта -->
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="index.html">Умный Школьник</a></h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="#apps-section">Приложения</a></li>
+                    <li><a href="about.html">О проекте</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <h2>Ваш навигатор в мире образовательных приложений!</h2>
+            <p>Откройте для себя лучшие инструменты, которые помогут вам учиться эффективнее, организовывать время и достигать успеха в школе.</p>
+            <a href="#apps-section" class="btn">Изучить приложения</a>
+        </div>
+    </section>
+
+    <section id="apps-section" class="category-section">
+        <div class="container">
+            <h2>Наши избранные приложения</h2>
+            <div class="filters">
+                <input type="text" id="searchInput" placeholder="Поиск по названию...">
+                <select id="categoryFilter">
+                    <option value="all">Все категории</option>
+                    <option value="organization">Организация и планирование</option>
+                    <option value="languages">Изучение языков</option>
+                    <option value="math-science">Математика и естественные науки</option>
+                    <option value="notes-research">Заметки и исследования</option>
+                    <option value="creativity-presentations">Творчество и презентации</option>
+                    <option value="exam-prep">Подготовка к экзаменам</option>
+                </select>
+            </div>
+
+            <div class="app-grid" id="appGrid">
+                <!-- Приложения будут загружены сюда через JavaScript или напрямую в HTML -->
+
+                <!-- Пример 1: Notion -->
+                <div class="app-card" data-category="organization notes-research">
+                    <img src="images/i.webp" alt="Notion Icon">
+                    <h3>Notion</h3>
+                    <p class="app-category">Организация, Заметки</p>
+                    <p class="app-description">Мощный инструмент для заметок, баз данных, планирования и совместной работы.</p>
+                    <a href="https://www.notion.so/" target="_blank" class="app-link">Подробнее и скачать</a>
+                </div>
+                <!-- игра у ударения--> 
+                <div class="app-card" data-category="organization notes-research">
+                    <img src="images/unnamed.png" alt="Ударения, орфоэпия, ЕГЭ">
+                    <h3>Ударения, орфоэпия, ЕГЭ
+                    </h3>
+                    <p class="app-category">Подготовка к экзаменам</p>
+                    <p class="app-description">Проверка на умения раставить ударение</p>
+                    <a href="https://play.google.com/store/apps/details?id=ru.gramotnee.udarenie" target="_blank" class="app-link">Подробнее и скачать</a>
+                </div>
+
+                <!-- Пример 2: Duolingo -->
+                <div class="app-card" data-category="languages">
+                    <img src="https://d35aaqx5ub95lt.cloudfront.net/images/splash/f92d5f2f7d56636846861c458c0d0b6c.svg" alt="Duolingo Icon">
+                    <h3>Duolingo</h3>
+                    <p class="app-category">Изучение языков</p>
+                    <p class="app-description">Популярное приложение для изучения иностранных языков в игровой форме.</p>
+                    <a href="https://www.duolingo.com/" target="_blank" class="app-link">Подробнее и скачать</a>
+                </div>
+
+                <!-- Пример 3: Photomath -->
+                <div class="app-card" data-category="math-science">
+                    <img src="images/i (1).webp" alt="Photomath Icon">
+                    <h3>Photomath</h3>
+                    <p class="app-category">Математика</p>
+                    <p class="app-description">Решает математические задачи, просто сфотографировав их.</p>
+                    <a href="https://photomath.com/" target="_blank" class="app-link">Подробнее и скачать</a>
+                </div>
+
+                <!-- Пример 4: Quizlet -->
+                <div class="app-card" data-category="notes-research exam-prep">
+                    <img src="images/i (2).webp" alt="Quizlet Icon">
+                    <h3>Quizlet</h3>
+                    <p class="app-category">Заучивание, Подготовка к экзаменам</p>
+                    <p class="app-description">Создание карточек для эффективного запоминания материала.</p>
+                    <a href="https://quizlet.com/" target="_blank" class="app-link">Подробнее и скачать</a>
+                </div>
+
+                <!-- Пример 5: Evernote -->
+                <div class="app-card" data-category="notes-research organization">
+                    <img src="images/i (3).webp" alt="Evernote Icon">
+                    <h3>Evernote</h3>
+                    <p class="app-category">Заметки, Организация</p>
+                    <p class="app-description">Универсальный блокнот для любых видов заметок и документов.</p>
+                    <a href="https://evernote.com/" target="_blank" class="app-link">Подробнее и скачать</a>
+                </div>
+
+                <!-- Пример 6: Todoist -->
+                <div class="app-card" data-category="organization">
+                    <img src="images/i (4).webp" alt="Todoist Icon">
+                    <h3>Todoist</h3>
+                    <p class="app-category">Планирование, Задачи</p>
+                    <p class="app-description">Приложение для управления задачами и проектами, помогает ничего не забыть.</p>
+                    <a href="https://todoist.com/" target="_blank" class="app-link">Подробнее и скачать</a>
+                </div>
+
+                <!-- Пример 8: Microsoft OneNote -->
+                <div class="app-card" data-category="notes-research organization">
+                    <img src="images/i (5).webp" alt="Microsoft OneNote Icon">
+                    <h3>Microsoft OneNote</h3>
+                    <p class="app-category">Заметки, Конспекты</p>
+                    <p class="app-description">Цифровая записная книжка для любых заметок, рисунков, веб-страниц.</p>
+                    <a href="https://www.onenote.com/" target="_blank" class="app-link">Подробнее и скачать</a>
+                </div>
+
+                <!-- Пример 9: Wolfram Alpha -->
+                <div class="app-card" data-category="math-science">
+                    <img src="images/i (6).webp" alt="Wolfram Alpha Icon">
+                    <h3>Wolfram Alpha</h3>
+                    <p class="app-category">Математика, Наука</p>
+                    <p class="app-description">Вычислительный поисковик для решения сложных задач по математике, физике и другим наукам.</p>
+                    <a href="https://www.wolframalpha.com/" target="_blank" class="app-link">Подробнее и скачать</a>
+                </div>
+
+                <!-- Пример 10: Canva -->
+                <div class="app-card" data-category="creativity-presentations">
+                    <img src="images/8439b51bb7a19f6e65ce1064bc37c197.svg" alt="Canva Icon">
+                    <h3>Canva</h3>
+                    <p class="app-category">Дизайн, Презентации</p>
+                    <p class="app-description">Простой графический редактор для создания презентаций, плакатов, инфографики.</p>
+                    <a href="https://www.canva.com/" target="_blank" class="app-link">Подробнее и скачать</a>
+                </div>
+
+                <!-- Пример 11: Anki -->
+                <div class="app-card" data-category="languages notes-research exam-prep">
+                    <img src="images/i (7).webp" alt="Anki Icon">
+                    <h3>Anki</h3>
+                    <p class="app-category">Заучивание, Языки</p>
+                    <p class="app-description">Мощная система флэш-карточек с интервальным повторением для запоминания.</p>
+                    <a href="https://apps.ankiweb.net/" target="_blank" class="app-link">Подробнее и скачать</a>
+                </div>
+
+                <!-- Пример 12: Mendeley -->
+                <div class="app-card" data-category="notes-research">
+                    <img src="images/i (8).webp" alt="Mendeley Icon">
+                    <h3>Mendeley</h3>
+                    <p class="app-category">Исследования, Литература</p>
+                    <p class="app-description">Менеджер библиографической информации для студентов и исследователей.</p>
+                    <a href="https://www.mendeley.com/" target="_blank" class="app-link">Подробнее и скачать</a>
+                </div>
+
+                <!-- Пример 14: GeoGebra -->
+                <div class="app-card" data-category="math-science">
+                    <img src="images/i (9).webp" alt="GeoGebra Icon">
+                    <h3>GeoGebra</h3>
+                    <p class="app-category">Геометрия, Алгебра</p>
+                    <p class="app-description">Интерактивная математическая программа для геометрии, алгебры, статистики.</p>
+                    <a href="https://www.geogebra.org/" target="_blank" class="app-link">Подробнее и скачать</a>
+                </div>
+
+                <!-- Пример 15: Forest -->
+                <div class="app-card" data-category="organization">
+                    <img src="images/icon.png" alt="Forest Icon">
+                    <h3>Forest</h3>
+                    <p class="app-category">Тайм-менеджмент, Фокус</p>
+                    <p class="app-description">Приложение для повышения продуктивности, которое помогает сфокусироваться на учебе.</p>
+                    <a href="https://www.forestapp.cc/" target="_blank" class="app-link">Подробнее и скачать</a>
+                </div>
+
+                
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Умный Школьник. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

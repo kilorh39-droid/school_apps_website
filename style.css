@@ -1,0 +1,332 @@
+/* Общие стили */
+:root {
+    --primary-color: #3498db; /* Синий */
+    --secondary-color: #2ecc71; /* Зеленый */
+    --text-color: #333;
+    --light-bg: #f4f4f4;
+    --card-bg: #fff;
+    --border-color: #ddd;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--light-bg);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+h1, h2, h3 {
+    color: var(--text-color);
+    margin-top: 0;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5em;
+    color: var(--primary-color);
+}
+
+.btn {
+    display: inline-block;
+    background: var(--secondary-color);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background: #27ae60;
+    text-decoration: none;
+}
+
+/* Header */
+header {
+    background: var(--primary-color);
+    color: #fff;
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px var(--shadow-color);
+}
+
+header h1 {
+    margin: 0;
+    display: inline-block;
+}
+
+header h1 a {
+    color: #fff;
+    text-decoration: none;
+}
+
+header nav {
+    float: right;
+    margin-top: 5px;
+}
+
+header nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+header nav ul li {
+    display: inline;
+    margin-left: 20px;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    color: #e0e0e0;
+    text-decoration: none;
+}
+
+/* Hero Section */
+#hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../images/hero_bg.jpg') no-repeat center center/cover; /* Добавьте фоновое изображение */
+    color: #fff;
+    text-align: center;
+    padding: 100px 0;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#hero h2 {
+    color: #fff;
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+#hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* App Section */
+.category-section {
+    padding: 60px 0;
+}
+
+.filters {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.filters input, .filters select {
+    padding: 10px 15px;
+    margin: 0 10px 10px 0;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.filters input:focus, .filters select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.app-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.app-card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    box-shadow: 0 5px 15px var(--shadow-color);
+    padding: 25px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.app-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.app-card img {
+    max-width: 80px;
+    height: auto;
+    margin-bottom: 15px;
+    border-radius: 15%;
+    box-shadow: 0 2px 5px var(--shadow-color);
+}
+
+.app-card h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+
+.app-card .app-category {
+    color: #777;
+    font-size: 0.9em;
+    margin-bottom: 15px;
+}
+
+.app-card .app-description {
+    font-size: 1em;
+    color: #555;
+    margin-bottom: 20px;
+    min-height: 60px; /* Чтобы карточки были одинаковой высоты */
+}
+
+.app-card .app-link {
+    background: var(--primary-color);
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.app-card .app-link:hover {
+    background: #2980b9;
+    text-decoration: none;
+}
+
+/* Other pages common styles */
+.content-section {
+    padding: 60px 0;
+    min-height: 60vh; /* Минимальная высота для контента */
+    background: var(--card-bg);
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px var(--shadow-color);
+}
+
+.content-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 30px;
+}
+
+/* About Page */
+#about-content p {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+#about-content ul {
+    list-style-type: disc;
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+#about-content li {
+    margin-bottom: 8px;
+}
+
+/* Contact Page */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    background: var(--light-bg);
+    border-radius: 10px;
+    box-shadow: 0 2px 10px var(--shadow-color);
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: calc(100% - 22px); /* Учитываем padding и border */
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-form button {
+    background: var(--primary-color);
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+    background: #2980b9;
+}
+
+/* Footer */
+footer {
+    background: var(--text-color);
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header nav {
+        float: none;
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    header nav ul li {
+        margin: 0 10px;
+        display: inline-block;
+    }
+
+    #hero h2 {
+        font-size: 2em;
+    }
+
+    .app-grid {
+        grid-template-columns: 1fr; /* Одна колонка на мобильных */
+    }
+
+    .filters input, .filters select {
+        width: calc(100% - 20px);
+        margin: 0 0 10px 0;
+    }
+}
